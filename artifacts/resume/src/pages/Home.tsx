@@ -82,7 +82,7 @@ export default function Home() {
                 className="text-6xl md:text-8xl font-bold tracking-tight leading-none"
                 style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
               >
-                Prvaish<br />Misra
+                Pravish<br />Misra
               </motion.h1>
 
               <motion.p variants={fadeIn} className="max-w-xl text-base text-muted-foreground leading-relaxed mt-4">
