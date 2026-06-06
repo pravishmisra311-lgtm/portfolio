@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -51,73 +51,73 @@
 }
 
 :root {
-  --background: 220 18% 9%;
-  --foreground: 210 14% 89%;
+  --background: 0 0% 100%;
+  --foreground: 0 0% 8%;
 
-  --card: 220 18% 12%;
-  --card-foreground: 210 14% 89%;
-  --card-border: 220 14% 20%;
+  --card: 0 0% 97%;
+  --card-foreground: 0 0% 8%;
+  --card-border: 0 0% 88%;
 
-  --popover: 220 18% 12%;
-  --popover-foreground: 210 14% 89%;
-  --popover-border: 220 14% 20%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 8%;
+  --popover-border: 0 0% 88%;
 
-  --primary: 213 42% 52%;
-  --primary-foreground: 220 18% 9%;
+  --primary: 0 0% 8%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 220 14% 18%;
-  --secondary-foreground: 210 14% 89%;
+  --secondary: 0 0% 95%;
+  --secondary-foreground: 0 0% 8%;
 
-  --muted: 220 14% 18%;
-  --muted-foreground: 215 12% 52%;
+  --muted: 0 0% 95%;
+  --muted-foreground: 0 0% 42%;
 
-  --accent: 213 42% 52%;
-  --accent-foreground: 220 18% 9%;
+  --accent: 0 0% 8%;
+  --accent-foreground: 0 0% 100%;
 
-  --destructive: 0 52% 38%;
-  --destructive-foreground: 210 14% 89%;
+  --destructive: 0 72% 40%;
+  --destructive-foreground: 0 0% 100%;
 
-  --border: 220 14% 20%;
-  --input: 220 14% 20%;
-  --ring: 213 42% 52%;
+  --border: 0 0% 88%;
+  --input: 0 0% 88%;
+  --ring: 0 0% 8%;
 
-  --app-font-sans: 'Outfit', sans-serif;
-  --app-font-serif: Georgia, serif;
+  --app-font-sans: 'Inter', sans-serif;
+  --app-font-serif: 'Playfair Display', Georgia, serif;
   --app-font-mono: 'JetBrains Mono', monospace;
   
-  --radius: 0.5rem;
+  --radius: 0.25rem;
 }
 
 .dark {
-  --background: 220 18% 9%;
-  --foreground: 210 14% 89%;
+  --background: 0 0% 100%;
+  --foreground: 0 0% 8%;
 
-  --card: 220 18% 12%;
-  --card-foreground: 210 14% 89%;
-  --card-border: 220 14% 20%;
+  --card: 0 0% 97%;
+  --card-foreground: 0 0% 8%;
+  --card-border: 0 0% 88%;
 
-  --popover: 220 18% 12%;
-  --popover-foreground: 210 14% 89%;
-  --popover-border: 220 14% 20%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 8%;
+  --popover-border: 0 0% 88%;
 
-  --primary: 213 42% 52%;
-  --primary-foreground: 220 18% 9%;
+  --primary: 0 0% 8%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 220 14% 18%;
-  --secondary-foreground: 210 14% 89%;
+  --secondary: 0 0% 95%;
+  --secondary-foreground: 0 0% 8%;
 
-  --muted: 220 14% 18%;
-  --muted-foreground: 215 12% 52%;
+  --muted: 0 0% 95%;
+  --muted-foreground: 0 0% 42%;
 
-  --accent: 213 42% 52%;
-  --accent-foreground: 220 18% 9%;
+  --accent: 0 0% 8%;
+  --accent-foreground: 0 0% 100%;
 
-  --destructive: 0 52% 38%;
-  --destructive-foreground: 210 14% 89%;
+  --destructive: 0 72% 40%;
+  --destructive-foreground: 0 0% 100%;
 
-  --border: 220 14% 20%;
-  --input: 220 14% 20%;
-  --ring: 213 42% 52%;
+  --border: 0 0% 88%;
+  --input: 0 0% 88%;
+  --ring: 0 0% 8%;
 }
 
 @layer base {
