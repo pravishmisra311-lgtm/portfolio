@@ -1,0 +1,14 @@
+{
+  "buildCommand": "cd artifacts/resume && npm install --legacy-peer-deps && npm run build",
+  "outputDirectory": "artifacts/resume/dist/public",
+  "installCommand": "echo 'skip'",
+  "framework": null,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "env": {
+    "PORT": "3000",
+    "BASE_PATH": "/",
+    "NODE_ENV": "production"
+  }
+}
