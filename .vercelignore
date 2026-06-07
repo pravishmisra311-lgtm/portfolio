@@ -1,0 +1,11 @@
+node_modules
+.git
+.local
+artifacts/resume/node_modules
+artifacts/api-server/node_modules
+artifacts/api-server/dist
+artifacts/mockup-sandbox/node_modules
+lib/*/node_modules
+scripts/node_modules
+.tsbuildinfo
+*.tsbuildinfo
