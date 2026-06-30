@@ -53,3 +53,4 @@ Thumbs.db
 .env.local
 .env.*.local
 create_repo.bat 
+.vercel

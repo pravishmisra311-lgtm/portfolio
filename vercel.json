@@ -1,14 +1,6 @@
 {
-  "buildCommand": "pnpm --filter @workspace/resume run build",
-  "installCommand": "pnpm install",
-  "outputDirectory": "artifacts/resume/dist/public",
-  "framework": null,
+  "outputDirectory": "artifacts/resume",
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
-  ],
-  "env": {
-    "PORT": "3000",
-    "BASE_PATH": "/",
-    "NODE_ENV": "production"
-  }
+  ]
 }
